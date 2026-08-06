@@ -20,6 +20,7 @@ Os tipos de alterações
 
 ### Alterado
 
+- Os nomes dos idiomas na janela de opções agora aparecem em seus idiomas nativos (Deutsch, English, Español, Italiano, Português), para fácil identificação pelos falantes de cada um.
 - README atualizado com a observação de que o macOS requer build manual e com as instruções para fazê-lo.
 
 ## [v1.4.0] - 2026-08-06
